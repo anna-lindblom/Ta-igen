@@ -1,1 +1,1 @@
-# Array, object och json
+# Array, object och JSON
