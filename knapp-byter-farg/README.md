@@ -39,8 +39,10 @@ knapp.addEventListener("click", function () {
 });
 ```
 
-
+## Vad är DOM?
+DOM (Document Object Model) är webbläsarens kopia av sidan, den som visas på skärmen just nu. När jag klickar på knappen ändrar JavaScript i DOM:en, och färgen byts live. Ändringen sparas inte i HTML-filen. Laddar jag om sidan bygger webbläsaren upp en ny DOM från HTML-filen, och då är jag tillbaka på utgångsläget igen.
 
 ## Manipulering av DOM - konsoltest
 <img src="dom-manipulering.png" alt="Manipulering av DOM i webbläsaren" width="500">
 
+[Tillbaka till huvud-README](../README.md)
