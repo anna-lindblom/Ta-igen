@@ -23,6 +23,7 @@ HTTP är språket som används mellan webläsare och server. Webläsaren skickar
 - I `POST` lagras datan som skickas i förfrågans kropp och är inte synligt i adressfältet.
 - I `GET` lagras datan i en frågesträng, i adressen efter ett ? Exempel: [https://github.com/anna-lindblom?tab=repositories&q=ite130](https://github.com/anna-lindblom?tab=repositories&q=ite130)
 - För- och nackdelar med metoderna
+
 |  | GET | POST  |
 | --- | --- | --- |
 | + | Enkelt, adressen kan sparas som bokmärke och delas | Datan syns inte i adressfältet. Kan skicka mycket data, även filer |
