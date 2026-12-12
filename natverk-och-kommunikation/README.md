@@ -28,3 +28,13 @@ HTTP är språket som används mellan webläsare och server. Webläsaren skickar
 | --- | --- | --- |
 | + | Enkelt, adressen kan sparas som bokmärke och delas | Datan syns inte i adressfältet. Kan skicka mycket data, även filer |
 | - | Allt syns i adressen och webläsarhistoriken. Begränsad längd. Olämpligt för lösenord | Kan inte bokmärkas. Uppdaterar man sidan frågar webläsaren om den ska skicka igen |
+
+## MQTT
+- Rad 28: talar om vilken broker som används, `"broker.mqtt-dashboard.com`
+- Rad 92: publicerar meddelandet ´Hello world´ på topic `outTopic`, men bara när anslutningen till brokern lyckas
+- Rad 94: prenumererar på topic `inTopic`
+- Data publiceras på `outTopic`
+- Subscribe sker på `inTopic`
+
+[Tillbaka till huvud-README](../README.md)
+
