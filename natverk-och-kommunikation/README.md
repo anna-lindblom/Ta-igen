@@ -16,6 +16,21 @@ Genom att använda kommandona `ipconfig`, `ipconfig /all` och `route print` tog 
 - När jag är i skolan är IP-adressen publik, det ser jag eftersom den börjar med 193.
 - IP-adresser som börjar med `192.168.`, `10.` eller `172.16.–172.31.` är privata.
 
+## Serial Monitor i Arduino
+Kodexempel:
+```cpp
+void setup() {
+  Serial.begin(115200);          // starta seriell port, hastighet 115200
+}
+
+void loop() {
+  Serial.println("Hej från Anna!");  // skicka en rad text
+  Serial.print("Tid sedan start (ms): ");
+  Serial.println(millis());           // millis() = millisekunder sedan start
+  delay(1000);                        // vänta 1 sekund
+}
+```
+
 ## HTTP
 HTTP är språket som används mellan webläsare och server. Webläsaren skickar en request och servern svara med ett response.
 
