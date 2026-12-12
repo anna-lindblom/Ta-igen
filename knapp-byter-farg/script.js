@@ -4,7 +4,7 @@ const knapp = document.getElementById("knapp");
 
 // 2. Säg vad som ska hända vid klick
 // En lista med färger att slumpa mellan
-const farger = ["lightgreen", "pink", "gold", "fuchsia", "khaki"];
+const farger = ["beige", "pink", "#CC5500", "plum", "forestgreen"];
 let tidigareIndex = -1;
 
 knapp.addEventListener("click", function () {
