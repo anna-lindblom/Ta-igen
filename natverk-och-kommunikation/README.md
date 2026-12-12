@@ -6,9 +6,9 @@ Genom att använda kommandona ´ipconfig`, ´ipconfig /all` och `route print` to
 
 ![Exempel på ipconfig gjord i skolan](ipconfig-skolan.png)
 
-IP-adress: 193.11.238.27 
+IP-adress: 193.11.238.27
 Subnet Mask: 255.255.252.0
-DNS: 130.243.76.76
+DNS: 130.243.76.76 
 Default Gateway: 193.11.236.1
 
 - När jag är i skolan är IP-adressen publik, det ser jag eftersom den börjar med 193.
