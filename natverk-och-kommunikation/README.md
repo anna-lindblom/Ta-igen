@@ -4,7 +4,7 @@ Här presenteras labbar för TCP/IP, Serial monitor i Arduino, HTTP och MQTT.
 ## TCP/IP
 Genom att använda kommandona `ipconfig`, `ipconfig /all` och `route print` tog jag reda på datorns IP-adress, subnet mask, DNS och default gateway.
 
-![Exempel på ipconfig gjord i skolan](ipconfig-skolan.png)
+<img src="ipconfig-skolan.png" alt="Exempel på ipconfig gjord i skolan" width="500">
 
 | Term | Svar |
 | --- | --- |
@@ -31,7 +31,7 @@ void loop() {
 }
 ```
 
-![Så här ser koden ut i Serial Monitor](serial-monitor.png)
+<img src="serial-monitor.png" alt="Så här ser koden ut i Serial Monitor" width="500">
 
 ## HTTP
 HTTP är språket som används mellan webläsare och server. Webläsaren skickar en request och servern svara med ett response.
