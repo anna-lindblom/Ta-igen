@@ -31,6 +31,8 @@ void loop() {
 }
 ```
 
+![Så här ser koden ut i Serial Monitor](serial-monitor.png)
+
 ## HTTP
 HTTP är språket som används mellan webläsare och server. Webläsaren skickar en request och servern svara med ett response.
 
