@@ -7,5 +7,7 @@ const knapp = document.getElementById("knapp");
 const farger = ["lightgreen", "pink", "gold", "fuchsia", "mustard yellow"];
 
 knapp.addEventListener("click", function () {
-  rubrik.style.backgroundColor = "lightblue";
+  const i = Math.floor(Math.random() * farger.length);  // slumpa ett platsnummer
+  rubrik.style.backgroundColor = farger[i];             // välj färgen på den platsen
+  console.log("Ny färg: " + farger[i]);                 // syns i konsolen (F12)
 });
