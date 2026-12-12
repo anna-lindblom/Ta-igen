@@ -15,3 +15,15 @@ Genom att använda kommandona `ipconfig`, `ipconfig /all` och `route print` tog 
 
 - När jag är i skolan är IP-adressen publik, det ser jag eftersom den börjar med 193.
 - IP-adresser som börjar med `192.168.`, `10.` eller `172.16.–172.31.` är privata.
+
+## HTTP
+HTTP är språket som används mellan webläsare och server. Webläsaren skickar en request och servern svara med ett response.
+
+- Du kan skicka data från en websida med `POST` och `GET`.
+- I `POST` lagras datan som skickas i förfrågans kropp och är inte synligt i adressfältet.
+- I `GET` lagras datan i en frågesträng, i adressen efter ett ? Exempel: [https://github.com/anna-lindblom?tab=repositories&q=ite130](https://github.com/anna-lindblom?tab=repositories&q=ite130)
+- För- och nackdelar med metoderna
+|  | GET | POST  |
+| --- | --- | --- |
+| + | Enkelt, adressen kan sparas som bokmärke och delas | Datan syns inte i adressfältet. Kan skicka mycket data, även filer |
+| - | Allt syns i adressen och webläsarhistoriken. Begränsad längd. Olämpligt för lösenord | Kan inte bokmärkas. Uppdaterar man sidan frågar webläsaren om den ska skicka igen |
