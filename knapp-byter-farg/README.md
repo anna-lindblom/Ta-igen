@@ -2,7 +2,7 @@
 Här kommer ett exempel på en knapp som byter bakgrundsfärgen på rubriken. Det slumpas fram en ny färg varje gång du klickar på knappen.
 
 ## Länk till knappen
-[Knappen som ändrar bakgrundsfärg på rubriken](http://127.0.0.1:5500/knapp-byter-farg/index.html)
+[Knappen som ändrar bakgrundsfärg på rubriken](https://anna-lindblom.github.io/Ta-igen/knapp-byter-farg/)
 
 ## Kodexempel script.js
 ```js
