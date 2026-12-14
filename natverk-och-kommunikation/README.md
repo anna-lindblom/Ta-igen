@@ -15,6 +15,8 @@ Genom att använda kommandona `ipconfig`, `ipconfig /all` och `route print` tog 
 
 - När jag är i skolan är IP-adressen publik, det ser jag eftersom den börjar med 193.
 - IP-adresser som börjar med `192.168.`, `10.` eller `172.16.–172.31.` är privata.
+- DNS: som växeln på jobbet. Jag skriver en webbadress, och datorn frågar DNS vilka koordinater (IP-adress) den har.
+- Default gateway: en mellanhand för allt som ska skickas ut ur hemnätet. Hemma är det min router.
 
 ## Serial Monitor i Arduino
 Kodexempel:
@@ -31,12 +33,12 @@ void loop() {
 }
 ```
 
-<img src="serial-monitor.png" alt="Så här ser koden ut i Serial Monitor" width="500">
+<img src="serial-monitor.png" alt="Serial Monitor på 115200 baud som skriver Hej från Anna! varje sekund" width="500">
 
 ## HTTP
-HTTP är språket som används mellan webläsare och server. Webläsaren skickar en request och servern svara med ett response.
+HTTP är språket som används mellan webbläsare och server. Webbläsaren skickar en request och servern svara med ett response.
 
-- Du kan skicka data från en websida med `POST` och `GET`.
+- Du kan skicka data från en webbsida med `POST` och `GET`.
 - I `POST` lagras datan som skickas i förfrågans kropp och är inte synligt i adressfältet.
 - I `GET` lagras datan i en frågesträng, i adressen efter ett ? Exempel: [https://github.com/anna-lindblom?tab=repositories&q=ite130](https://github.com/anna-lindblom?tab=repositories&q=ite130)
 - För- och nackdelar med metoderna
@@ -47,8 +49,8 @@ HTTP är språket som används mellan webläsare och server. Webläsaren skickar
 | - | Allt syns i adressen och webläsarhistoriken. Begränsad längd. Olämpligt för lösenord | Kan inte bokmärkas. Uppdaterar man sidan frågar webläsaren om den ska skicka igen |
 
 ## MQTT
-- Rad 28: talar om vilken broker som används, `"broker.mqtt-dashboard.com`
-- Rad 92: publicerar meddelandet ´Hello world´ på topic `outTopic`, men bara när anslutningen till brokern lyckas
+- Rad 28: talar om vilken broker som används, `broker.mqtt-dashboard.com`
+- Rad 92: publicerar meddelandet `Hello world` på topic `outTopic`, men bara när anslutningen till brokern lyckas
 - Rad 94: prenumererar på topic `inTopic`
 - Data publiceras på `outTopic`
 - Subscribe sker på `inTopic`

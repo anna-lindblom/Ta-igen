@@ -63,8 +63,8 @@ tillbaka.namn;          // "Anna"
 
 |  | Array | Object | JSON |
 | --- | --- | --- | --- |
-| Tecken | [] | {} |  |
-| Hämta ett värde med | person | person | text |
-| Används till | lista | fakta | kopia |
+| Tecken | [] | {} | '' |
+| Hämta ett värde med | [0] | .person | text |
+| Används till | lista | fakta | kopia, för att spara och skicka |
 
 [Tillbaka till huvud-README](../README.md)
